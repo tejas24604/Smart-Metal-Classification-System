@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Metal Scanner Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Metal Scanner</h1>
+            <div class="connection-status" id="connectionStatus">Connecting to Firebase...</div>
+        </header>
+
+        <!-- Main Status Card -->
+        <div class="status-card" id="statusCard">
+            <div class="status-title">Current System Status</div>
+            <div class="status-text" id="statusText">WAITING FOR DATA...</div>
+        </div>
+
+        <!-- Live Sensors Card -->
+        <div class="sensor-card">
+            <div class="sensor-row">
+                <span class="sensor-label">Proximity Sensor</span>
+                <span class="sensor-value" id="proxValue">OFF</span>
+            </div>
+            <div class="sensor-row">
+                <span class="sensor-label">Hall Sensor (Diff)</span>
+                <span class="sensor-value" id="hallValue">0 / 15</span>
+            </div>
+        </div>
+
+        <!-- Statistics Card -->
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-num" id="totalCount" style="color:#38bdf8;">0</div>
+                <div class="stat-label">Total</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-num ferrous" id="ferrousCount">0</div>
+                <div class="stat-label">Ferrous</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-num nonferrous" id="nonFerrousCount">0</div>
+                <div class="stat-label">Non-Ferrous</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Your Custom JS Module -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>
